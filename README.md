@@ -13,7 +13,7 @@ A monthly series on the Compose mechanisms Android developers use every day but 
 |---|---|---|
 | 1 | Modifier.Node — the heart of the modifier system | [EN](https://medium.com/@tugbacevizci/compose-deep-dives-1-writing-custom-modifiers-with-modifier-node-1f4ebfcf5502) · [TR](https://medium.com/@tugbacevizci/composeun-derinlikleri-1-modifier-node-ile-custom-modifier-yazmak-b16a1ac67fc1) · [Code](https://github.com/tugbaa/compose-deep-dives/tree/main/samples/modifier-node) |
 | 2 | The input system: pointer, focus and keyboard | [TR](https://medium.com/@tugbacevizci/composeun-derinlikleri-2-dokunma-focus-ve-klavye-888e60b9b1dc) · [Code](https://github.com/tugbaa/compose-deep-dives/tree/main/samples/input-system) |
-| 3 | The layout engine: measure and placement | [EN](https://medium.com/@tugbacevizci/compose-deep-dives-3-the-layout-engine-measure-and-placement-5d4cab2b690c) · [TR](https://medium.com/@tugbacevizci/composeun-derinlikleri-3-layout-motoru-measure-ve-placement-90ea60752457) |
+| 3 | The layout engine: measure and placement | [EN](https://medium.com/@tugbacevizci/compose-deep-dives-3-the-layout-engine-measure-and-placement-5d4cab2b690c) · [TR](https://medium.com/@tugbacevizci/composeun-derinlikleri-3-layout-motoru-measure-ve-placement-90ea60752457) · [Code](https://github.com/tugbaa/compose-deep-dives/tree/main/samples/layout-engine) |
 | 4 | Recomposition: when does Compose actually run? | _Jan 2027_ |
 | 5 | The snapshot system | _Feb 2027_ |
 | 6 | Stability & skipping, with compiler reports | _Mar 2027_ |
